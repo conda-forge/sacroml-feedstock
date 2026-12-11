@@ -1,5 +1,5 @@
 {% set name = "sacroml" %}
-{% set version = "2.0.1" %}
+{% set version = "2.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 6802eac517d69809ea1d49db1a312fd9020cb4b154fde8736c7c00a81140fe93
+  sha256: ba080ae08834b892c8473d6987ae3c490a8b10a56c3926b77d1cb9bc53821d1c
 
 build:
   number: 0
@@ -31,11 +31,12 @@ requirements:
     - fpdf
     - pypdf
     - multiprocess
-    - scikit-learn >=1.0,<2.0
+    - scikit-learn
     - xgboost
     - dictdiffer
     - pytorch
     - prompt-toolkit
+    - jsonschema
 
 test:
   imports:
@@ -55,3 +56,4 @@ about:
 extra:
   recipe-maintainers:
     - rpreen
+    - jim-smith
